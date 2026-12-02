@@ -3,6 +3,8 @@
 Exploratory data analysis of climate events around the world in 2020 to 2025.
 Author: Akmeiir Amirseit.
 
+**Repository:** [github.com/akmeir07/climate-disasters-eda](https://github.com/akmeir07/climate-disasters-eda) · **Portfolio:** [akmeir07.github.io](https://akmeir07.github.io) · **All my projects:** [github.com/akmeir07](https://github.com/akmeir07)
+
 | File | What it is |
 |---|---|
 | [`climate_disasters_eda.ipynb`](climate_disasters_eda.ipynb) | The full analysis, runs from top to bottom |
