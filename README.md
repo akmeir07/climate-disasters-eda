@@ -9,7 +9,7 @@ Author: Akmeiir Amirseit.
 |---|---|
 | [`climate_disasters_eda.ipynb`](climate_disasters_eda.ipynb) | The full analysis, runs from top to bottom |
 | `global_climate_events_economic_impact_2020_2025.csv` | The data (one climate event per row) |
-| [`key_chart.png`](key_chart.png) | The key chart shown below |
+| [`key_chart.svg`](key_chart.svg) | The key chart shown below |
 
 ## 1. Question
 
@@ -32,7 +32,7 @@ What drives the economic cost of a climate disaster: how severe it is, how long 
 
 How long an event lasts matters more for cost than how severe it is: the correlation with cost per person is 0.52 for duration and only 0.21 for severity, while severity is linked more to injuries, deaths and infrastructure damage. The three longest event types (heatwaves, droughts and cold waves, 26 to 28 days on average) caused 81% of all economic damage. Money loss and human loss do not follow the same pattern, and only 2 of 3,000 events received any international aid.
 
-![Three long-lasting event types caused 81% of all damage](key_chart.png)
+![Three long-lasting event types caused 81% of all damage](key_chart.svg)
 
 ## 5. What I learned
 
